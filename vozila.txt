@@ -1,0 +1,6 @@
+Auto marke Renault ima registraciju os-111-aa, godina proivodnje je 2019, broj vrata: 5.
+Auto marke Škoda ima registraciju pu-222-bb, godina proivodnje je 2016, broj vrata: 5.
+Auto marke VW ima registraciju zg-333-cc, godina proivodnje je 2020, broj vrata: 3.
+Motocikl marke Honda ima registraciju os-444-dd, godina proivodnje je 2017, tip motora: tip1.
+Motocikl marke Yamaha ima registraciju pu-555-ee, godina proivodnje je 2026, tip motora: tip2.
+Motocikl marke Ducati ima registraciju zg-666-ff, godina proivodnje je 2024, tip motora: tip3.
